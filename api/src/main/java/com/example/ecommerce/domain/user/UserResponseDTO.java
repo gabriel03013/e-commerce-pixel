@@ -1,5 +1,10 @@
 package com.example.ecommerce.domain.user;
 
-public class UserResponseDTO {
-    
+public record UserResponseDTO(
+        long id,
+        String email,
+        String name,
+        UserRole role
+) {
 }
+
