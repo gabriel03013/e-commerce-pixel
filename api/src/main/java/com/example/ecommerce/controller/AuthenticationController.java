@@ -46,7 +46,6 @@ public class AuthenticationController {
     @Autowired
     private UserService userService;
 
-
     @PostMapping("/login")
     public ResponseEntity login(@RequestBody @Valid AuthenticationDTO data){
         var usernamePassword = new UsernamePasswordAuthenticationToken(data.email(), data.password());

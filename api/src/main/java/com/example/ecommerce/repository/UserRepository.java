@@ -18,6 +18,6 @@ public interface UserRepository extends JpaRepository<User, String> {
 
     @Modifying
     @Transactional
-    @Query("UPDATE User e SET e.status = 'active' WHERE e.email = :email")
+    @Query("UPDATE Users e SET e.status = 'active' WHERE e.email = :email")
     int activateByEmail(@Param("email") String email);
 }
